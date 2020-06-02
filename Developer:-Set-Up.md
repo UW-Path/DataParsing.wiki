@@ -10,6 +10,6 @@ Refer to requirements.txt for all the Python modules needed. Project is built wi
         'HOST': 'localhost',
         'PORT': '8888'
 2. Run the following script to load all parse tables
-    - `/bin/bash /Users/calderlund/UWPathGithub/Data-Parsing/PopulateDatabase.sh`
+    - `/bin/bash /path/to/Data-Parsing/PopulateDatabase.sh`
     - Use optional `--python3` flag if you use `python3` instead of `python`
     - Check logs to verify that data was added correctly
