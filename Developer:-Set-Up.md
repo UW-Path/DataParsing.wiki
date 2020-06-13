@@ -12,5 +12,7 @@ Make sure Postgres is setup:
 
 ## Using Docker ##
 `docker-compose up --build` builds dependencies and parses data
+
 `docker-compose up` parses data
+
 `docker-compose up -d db` starts database without parsing data
